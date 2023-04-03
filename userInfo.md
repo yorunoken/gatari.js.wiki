@@ -4,7 +4,7 @@ Get user's general info. If user doesn’t exist, is restricted or hidden, the s
 
 ```js
 const { v1 } = require("gatari-api-wrapper");
-v1.user.info(user);
+await v1.user.info(user);
 ```
 ## Parameters
 
