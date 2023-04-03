@@ -14,6 +14,7 @@ v1.user.info(user);
 
 ## Response
 
+```typescript
 [
   {
     abbr: 'UOH',
@@ -32,3 +33,4 @@ v1.user.info(user);
     username_aka: ''
   }
 ]
+```
