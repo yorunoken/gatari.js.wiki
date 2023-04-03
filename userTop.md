@@ -7,6 +7,7 @@ Get user's best scores by pp.
 const { v1 } = require("gatari-api-wrapper");
 await v1.user.top(user, { mode, page, length, mods});
 ```
+
 ## Parameters
 
 | Parameter | Type | Description
