@@ -1,4 +1,4 @@
-
+Get ranked score leaderboard, 50 players per page.
 
 ## Function
 
