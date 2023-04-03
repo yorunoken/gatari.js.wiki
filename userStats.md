@@ -10,8 +10,8 @@ await v1.user.stats(user, mode);
 
 | Parameter | Type | Description
 | --------- | ---- | -----------
-| user | ``string/number`` | id/username of the user (note that response time will be a little slower if username is provided)
-| mode| ``number`` | id of the game mode, `0` for `osu`, `1` for `taiko`, `2` for fruits, `3` for mania
+| user | ``string/number`` | id/username of the user (required) (note that response time will be a little slower if username is provided)
+| mode| ``number`` | id of the game mode (required), `0` for `osu`, `1` for `taiko`, `2` for fruits, `3` for mania
 
 ## Response
 
