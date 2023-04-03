@@ -10,7 +10,7 @@ await v1.user.info(user);
 
 | Parameter | Type | Description
 | --------- | ---- | -----------
-| user | ``string/number`` | id/username of the user (note that response time will be a little slower if username is provided)
+| user | ``string/number`` | id/username of the user (required) (note that response time will be a little slower if username is provided)
 
 ## Response
 
