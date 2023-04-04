@@ -13,23 +13,14 @@ await tools.accuracy({ n300, n100, n50, nmiss, ngeki, nkatu, mode });
 | --------- | ---- | -----------
 | n300 | ``number`` | 300 count
 | n100 | ``number`` | 100 count
-| n300 | ``number`` | 300 count
+| n50 | ``number`` | 50 count
+| nmiss | ``number`` | miss count
+| ngeki | ``number`` | geki count
+| nkatu | ``number`` | katu count
+| mode | ``number`` | id of the game mode (required), `0` for `osu`, `1` for `taiko`, `2` for fruits, `3` for mania
 
 ## Response
 
 ```typescript
-[
-  {
-    user: 6246,
-    username: 'Lord Abaddon',
-    country: 'RU',
-    ranked_score: 22804304027,
-    pp: 6249,
-    accuracy: 99.097213745117,
-    playcount: 25524,
-    level: 100,
-    clan: { id: 233, abbr: 'MLG' },
-    active: false
-  }
-] ...
+99.32
 ```
