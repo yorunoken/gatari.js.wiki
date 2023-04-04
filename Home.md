@@ -21,3 +21,7 @@ Welcome to the gatari-api-wrapper wiki!
 ## tools
 
 [tools.accuracy](https://github.com/YoruNoKen/gatari-api-wrapper/wiki/toolsAccuracy) | [tools.grade](https://github.com/YoruNoKen/gatari-api-wrapper/wiki/toolsGrade)
+
+## mods
+
+[mods.name](https://github.com/YoruNoKen/gatari-api-wrapper/wiki/modsName) | [mods.id](https://github.com/YoruNoKen/gatari-api-wrapper/wiki/modsId)
