@@ -17,3 +17,7 @@ Welcome to the gatari-api-wrapper wiki!
 ## other
 
 [other.topScores](https://github.com/YoruNoKen/gatari-api-wrapper/wiki/otherTopScores)
+
+## tools
+
+[tools.accuracy](https://github.com/YoruNoKen/gatari-api-wrapper/wiki/toolsAccuracy) | [tools.grade](https://github.com/YoruNoKen/gatari-api-wrapper/wiki/toolsGrade)
